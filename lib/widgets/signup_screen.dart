@@ -13,30 +13,39 @@ class SignupScreen extends StatelessWidget {
           child: SingleChildScrollView(
             child: Column(
               children: [
+                Image.asset('assets/img/logo.png', height: 140),
+
+
                 const SizedBox(height: 20),
                 const Text(
-                  "Sign Up",
+                  "Sign up",
                   style: TextStyle(
                     fontSize: 28,
                     fontWeight: FontWeight.bold,
                     color: Color(0xFF033d5a),
                   ),
                 ),
+
                 const SizedBox(height: 30),
+
                 const TextField(
                   decoration: InputDecoration(
                     labelText: 'Name',
                     border: OutlineInputBorder(),
                   ),
                 ),
+
                 const SizedBox(height: 15),
+
                 const TextField(
                   decoration: InputDecoration(
-                    labelText: 'Email',
+                    labelText: 'Login',
                     border: OutlineInputBorder(),
                   ),
                 ),
+
                 const SizedBox(height: 15),
+
                 const TextField(
                   obscureText: true,
                   decoration: InputDecoration(
@@ -44,7 +53,9 @@ class SignupScreen extends StatelessWidget {
                     border: OutlineInputBorder(),
                   ),
                 ),
+
                 const SizedBox(height: 20),
+
                 ElevatedButton(
                   onPressed: () {
                     showDialog(
@@ -55,13 +66,12 @@ class SignupScreen extends StatelessWidget {
                       ),
                     );
                   },
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: const Color(0xFF033d5a),
-                    minimumSize: const Size(double.infinity, 50),
-                  ),
                   child: const Text("Sign up"),
                 ),
+
+
                 const SizedBox(height: 10),
+
                 OutlinedButton(
                   onPressed: () {
                     Navigator.pop(context);

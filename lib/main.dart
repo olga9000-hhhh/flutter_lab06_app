@@ -5,7 +5,7 @@ void main() {
   runApp(const MyApp());
 }
 
-class MyApp extends StatelessWidget {
+class MyApp extends StatelessWidget { //наслідує
   const MyApp({super.key});
 
   @override
@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF033d5a)),
         useMaterial3: true,
       ),
-      home: const SignInScreen(),
+      home: const SignInScreen(), //початковий домашній екран
     );
   }
 }

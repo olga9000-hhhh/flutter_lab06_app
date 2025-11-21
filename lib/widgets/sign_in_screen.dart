@@ -8,7 +8,6 @@ class SignInScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       body: Padding(
         padding: const EdgeInsets.all(24.0),
         child: Center(
@@ -17,23 +16,20 @@ class SignInScreen extends StatelessWidget {
               children: [
                 Image.asset('assets/img/logo.png', height: 140),
 
-
                 const SizedBox(height: 20),
-                const Text(
+
+                // Заголовок береться з ThemeData.textTheme.headlineMedium
+                Text(
                   "Authorization",
-                  style: TextStyle(
-                    fontSize: 28,
-                    fontWeight: FontWeight.bold,
-                    color: Color(0xFF033d5a),
-                  ),
+                  style: Theme.of(context).textTheme.headlineMedium,
                 ),
 
                 const SizedBox(height: 30),
 
+                // TextField стилізується InputDecorationTheme із ThemeData
                 const TextField(
                   decoration: InputDecoration(
                     labelText: 'Login',
-                    border: OutlineInputBorder(),
                   ),
                 ),
 
@@ -43,12 +39,12 @@ class SignInScreen extends StatelessWidget {
                   obscureText: true,
                   decoration: InputDecoration(
                     labelText: 'Password',
-                    border: OutlineInputBorder(),
                   ),
                 ),
 
                 const SizedBox(height: 20),
 
+                // ElevatedButton стилізується ElevatedButtonThemeData із ThemeData
                 ElevatedButton(
                   onPressed: () {
                     showDialog(
@@ -62,9 +58,9 @@ class SignInScreen extends StatelessWidget {
                   child: const Text("Login"),
                 ),
 
-
                 const SizedBox(height: 10),
 
+                // OutlinedButton – стиль із ThemeData
                 OutlinedButton(
                   onPressed: () {
                     Navigator.push(
@@ -77,6 +73,7 @@ class SignInScreen extends StatelessWidget {
                   child: const Text("Sign up"),
                 ),
 
+                // TextButton – теж з ThemeData
                 TextButton(
                   onPressed: () {
                     Navigator.push(

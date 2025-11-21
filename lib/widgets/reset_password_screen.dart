@@ -6,7 +6,6 @@ class ResetPasswordScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       body: Padding(
         padding: const EdgeInsets.all(24.0),
         child: Center(
@@ -15,23 +14,20 @@ class ResetPasswordScreen extends StatelessWidget {
               children: [
                 Image.asset('assets/img/logo.png', height: 140),
 
-
                 const SizedBox(height: 20),
-                const Text(
+
+                // Заголовок тепер бере стиль із ThemeData
+                Text(
                   "Reset",
-                  style: TextStyle(
-                    fontSize: 28,
-                    fontWeight: FontWeight.bold,
-                    color: Color(0xFF033d5a),
-                  ),
+                  style: Theme.of(context).textTheme.headlineMedium,
                 ),
 
                 const SizedBox(height: 30),
 
+                // TextField стилізується через InputDecorationTheme
                 const TextField(
                   decoration: InputDecoration(
                     labelText: 'Email',
-                    border: OutlineInputBorder(),
                   ),
                 ),
 
@@ -49,7 +45,6 @@ class ResetPasswordScreen extends StatelessWidget {
                   },
                   child: const Text("Reset"),
                 ),
-
 
                 const SizedBox(height: 10),
 

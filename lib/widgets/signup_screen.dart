@@ -6,7 +6,6 @@ class SignupScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       body: Padding(
         padding: const EdgeInsets.all(24.0),
         child: Center(
@@ -15,15 +14,12 @@ class SignupScreen extends StatelessWidget {
               children: [
                 Image.asset('assets/img/logo.png', height: 140),
 
-
                 const SizedBox(height: 20),
-                const Text(
+
+                // Тепер стиль береться з ThemeData.textTheme.headlineMedium
+                Text(
                   "Sign up",
-                  style: TextStyle(
-                    fontSize: 28,
-                    fontWeight: FontWeight.bold,
-                    color: Color(0xFF033d5a),
-                  ),
+                  style: Theme.of(context).textTheme.headlineMedium,
                 ),
 
                 const SizedBox(height: 30),
@@ -31,7 +27,6 @@ class SignupScreen extends StatelessWidget {
                 const TextField(
                   decoration: InputDecoration(
                     labelText: 'Name',
-                    border: OutlineInputBorder(),
                   ),
                 ),
 
@@ -40,7 +35,6 @@ class SignupScreen extends StatelessWidget {
                 const TextField(
                   decoration: InputDecoration(
                     labelText: 'Login',
-                    border: OutlineInputBorder(),
                   ),
                 ),
 
@@ -50,7 +44,6 @@ class SignupScreen extends StatelessWidget {
                   obscureText: true,
                   decoration: InputDecoration(
                     labelText: 'Password',
-                    border: OutlineInputBorder(),
                   ),
                 ),
 
@@ -68,7 +61,6 @@ class SignupScreen extends StatelessWidget {
                   },
                   child: const Text("Sign up"),
                 ),
-
 
                 const SizedBox(height: 10),
 
